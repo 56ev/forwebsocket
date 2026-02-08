@@ -1,0 +1,16 @@
+{
+  "name": "figma-phone-remote-relay",
+  "version": "1.0.0",
+  "description": "WebSocket relay server for Figma Phone Remote plugin",
+  "main": "relay-server.js",
+  "scripts": {
+    "start": "node relay-server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2"
+  },
+  "engines": {
+    "node": ">=16.x"
+  }
+}
